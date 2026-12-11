@@ -53,7 +53,7 @@ export PATH="$NPM_PREFIX/bin:$PATH"
 if ! grep -q '.npm-global/bin' ~/.zprofile 2>/dev/null; then
   echo 'export PATH="$HOME/.npm-global/bin:$PATH"' >> ~/.zprofile
 fi
-npm install -g --allow-scripts=@google/genai,esbuild,koffi,protobufjs,openclaw openclaw@latest
+npm install -g --allow-scripts=@google/genai,esbuild,koffi,protobufjs,openclaw openclaw@2026.11.2
 hash -r
 echo "✅ OpenClaw 설치 완료 ($(openclaw --version))"
 
